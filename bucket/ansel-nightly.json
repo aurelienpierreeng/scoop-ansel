@@ -1,10 +1,10 @@
 {
-    "version": "0.0.0+5488.gc958cdf1db",
+    "version": "0.0.0+5489.g178123f873",
     "description": "Photo editor and library manager for digital negatives (nightly build)",
     "homepage": "https://ansel.photos/",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/aurelienpierreeng/ansel/releases/download/nightly-2026-12/ansel-0.0.0%2B5488.gc958cdf1db-win64.exe",
-    "hash": "62381bd9cd23fd97ee64d56a5a9ee61773784590d488fafe38c6d46976c394e4",
+    "url": "https://github.com/aurelienpierreeng/ansel/releases/download/nightly-2026-12/ansel-0.0.0%2B5489.g178123f873-win64.exe",
+    "hash": "ee56c25939c238b788d41f234234fb2a75d616beaa857c3b519f2404878d6b4e",
     "innosetup": false,
     "installer": {
         "args": [
